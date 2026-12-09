@@ -1,0 +1,8 @@
+streamlit
+streamlit-js-eval
+pandas
+fastapi
+uvicorn
+scikit-learn
+streamlit
+pandas
