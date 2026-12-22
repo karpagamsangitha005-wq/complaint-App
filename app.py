@@ -177,7 +177,11 @@ if menu == "🏠 Home / Register Complaint":
                     st.error("❌ Please accept the declaration checkbox.")
                 else:
                     cid = db.add_complaint(name, mobile, cat_ai, dept, location, desc, pri)
-                    st.video("success.mp4")
+                    video_box = st.empty()
+                    video_box.video("success.mp4")
+                    import time
+                    time.sleep(4)
+                    video_box.empty()
                     st.success("✅ Complaint Registered Successfully!")
                     st.subheader("🎉 Your Complaint Has Been Submitted!")
                     st.info(f"🆔 Complaint ID: TN2026-{cid}")
