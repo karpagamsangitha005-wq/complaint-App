@@ -177,7 +177,7 @@ if menu == "🏠 Home / Register Complaint":
                     st.error("❌ Please accept the declaration checkbox.")
                 else:
                     cid = db.add_complaint(name, mobile, cat_ai, dept, location, desc, pri)
-                    st.markdown('<video autoplay muted playsinline style="position:fixed;top:0;left:0;width:100vw;height:100vh;object-fit:cover;z-index:9999;"><source src="https://raw.githubusercontent.com/Sangitha2006/complaint-app/main/success.mp4" type="video/mp4"></video>', unsafe_allow_html=True)
+                    st.markdown('<video autoplay muted playsinline style="position:fixed;top:0;left:0;width:100vw;height:100vh;object-fit:cover;z-index:9999;"><source src="https://raw.githubusercontent.com/karpagamsangitha005-wq/complaint-App/main/success.mp4" type="video/mp4"></video>', unsafe_allow_html=True)
                     import time
                     time.sleep(4)
                     st.rerun()
